@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vaidehi Narvekar, Aspiring AI/ML Engineer</title>
+<meta name="description" content="Portfolio of Vaidehi Narvekar, B.Tech student in Artificial Intelligence and Data Science at SVKM's DJSCE. Machine learning, data analytics and development.">
+<link rel="preload" href="fonts/MonaSans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+<canvas id="stage" aria-hidden="true"></canvas>
+
+<header>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav class="nav-links" id="nav" aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#featured">Featured</a>
+    <a href="#technical">Technical</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#achievements">Hackathons</a>
+    <a href="#learning">Learning</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section id="home" data-form="net" data-screen-label="01 Home">
+    <h1 class="name" aria-label="Vaidehi Narvekar"><span aria-hidden="true">Vaidehi</span><span aria-hidden="true">Narvekar</span></h1>
+    <div class="hero-foot">
+      <div>
+        <p class="role">Aspiring AI/ML Engineer</p>
+        <p>Building intelligent systems. Exploring data. Creating meaningful technology.</p>
+      </div>
+      <div class="swap" data-auto role="group" aria-label="Focus areas">
+        <button type="button" data-to="net" aria-pressed="true">AI / ML</button>
+        <button type="button" data-to="surface" aria-pressed="false">Data Analytics</button>
+        <button type="button" data-to="lattice" aria-pressed="false">Development</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="wrap split right" data-form="mono" data-screen-label="02 About Me">
+    <div class="col">
+      <h2>About me</h2>
+      <p class="lead">I'm a B.Tech student in Artificial Intelligence and Data Science. I like problems where the model has to answer to someone: a small business asking why it was scored that way, or a person who can't tell two lines on a chart apart.</p>
+      <dl class="facts">
+        <div>
+          <dt>Education</dt>
+          <dd>B.Tech in Artificial Intelligence &amp; Data Science<br>SVKM's Dwarkadas J. Sanghvi College of Engineering</dd>
+          <dd class="years" aria-label="2025 to 2029, expected graduation"><span class="in">2025</span><span class="in">2026</span><span>2027</span><span>2028–29 expected</span></dd>
+        </div>
+        <div>
+          <dt>Interests</dt>
+          <dd>Explainable machine learning, accessible technology, speech and environmental data, and full-stack products that put models to use.</dd>
+        </div>
+        <div>
+          <dt>Career goals</dt>
+          <dd>To work as an AI/ML engineer. The next step is an internship or a research role where I can build alongside experienced people.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="featured" data-screen-label="03 Featured Projects">
+    <div data-form="india" data-theme="dark">
+      <div class="feat-head"><h2>Featured projects</h2></div>
+      <article class="wrap split feat" data-screen-label="03a VayuDrishti">
+        <div class="col">
+          <h3>VayuDrishti</h3>
+          <p class="lead">An environmental intelligence and compliance platform covering all of India. It tracks PM2.5 and PM10 incidents against safety standards.</p>
+          <p>Each incident can be followed as a case on a live map dashboard, with AI-assisted analysis from a Hugging Face model.</p>
+          <p class="res">Top 3 at HackOps 2, Infomatrix</p>
+          <p class="stack">Hugging Face, Supabase, Cloudinary</p>
+          <p class="note">Column heights on the map are illustrative.</p>
+        </div>
+      </article>
+    </div>
+
+    <article class="wrap split right feat" data-form="credit" data-theme="dark" data-screen-label="03b Vridhi AI">
+      <div class="col">
+        <h3>Vridhi.ai</h3>
+        <p class="lead">Credit risk analytics for MSMEs. It scores creditworthiness from GST filings, UPI transaction volume and utility payments instead of a traditional CIBIL score.</p>
+        <p>SHAP explains every score, and a fairness layer audits the results.</p>
+        <p class="res">Top 40 of 6,000+ registrations at CodeSlayer 2.0, qualified for the Delhi finals</p>
+        <p class="stack">Next.js, FastAPI, SHAP</p>
+        <div id="signals">
+          <label>GST filings <output></output><input type="range" min="0" max="100" value="85"></label>
+          <label>UPI volume <output></output><input type="range" min="0" max="100" value="70"></label>
+          <label>Utility payments <output></output><input type="range" min="0" max="100" value="30"></label>
+        </div>
+        <p class="note">Move a signal to see its effect. This is an illustration, not the live model.</p>
+        <div class="acts">
+          <a class="btn" href="https://vridhiai-dyj2nqik.manus.space/" target="_blank" rel="noopener">Open live demo</a>
+          <a class="btn line" href="https://github.com/Vaidehi42/Vridhi-ai" target="_blank" rel="noopener">View code</a>
+        </div>
+      </div>
+    </article>
+
+    <div data-form="briefBefore" data-theme="dark" id="brief-block">
+      <article class="wrap split feat" data-screen-label="03c BriefReady">
+        <div class="col">
+          <h3>BriefReady</h3>
+          <p class="lead">An AI-assisted project briefing tool. It has a Gemini-powered AI mode, plus a deterministic engine that works offline.</p>
+          <p class="res">Top 50 finalist stage, CodeElitePune Hackathon by We Code Coders</p>
+          <p>Built by a team of two and advanced through all three rounds.</p>
+          <p class="stack">Next.js 16, React 19, Tailwind, Gemini, Vercel</p>
+          <div class="swap" role="group" aria-label="Show the request before or after BriefReady">
+            <button type="button" data-to="briefBefore" aria-pressed="true">Loose requests</button>
+            <button type="button" data-to="briefAfter" aria-pressed="false">Structured brief</button>
+          </div>
+          <div class="acts">
+            <a class="btn" href="https://briefready-one-tau.vercel.app/" target="_blank" rel="noopener">Open live site</a>
+            <a class="btn line" href="https://github.com/Vaidehi42/BriefReady" target="_blank" rel="noopener">View code</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="technical" class="wrap split" data-form="plate" data-screen-label="04 Technical Projects">
+    <div class="col">
+      <h2>Technical projects</h2>
+      <div class="t-item open" data-shape="plate">
+        <h3><button type="button" aria-expanded="true">AdaptiveVision <small>Research</small></button></h3>
+        <div class="t-body"><div>
+          <p>A real-time colour correction tool for people with Color Vision Deficiency. It pairs screen capture and daltonization with AI/ML that recognises context, such as graphs, maps and warnings, rather than applying one blanket filter.</p>
+          <p class="stack">Long-term IPD project, team of four, 18–24 months. Currently in research and literature review.</p>
+        </div></div>
+      </div>
+      <div class="t-item" data-shape="voice">
+        <h3><button type="button" aria-expanded="false">SERACI <small>Machine learning</small></button></h3>
+        <div class="t-body"><div>
+          <p>Real-time speech emotion analysis to support cybercrime investigation. It captures live audio, classifies emotional tone with a wav2vec2-based Hugging Face model, and computes a custom urgency score to flag high-risk calls.</p>
+          <p class="stack">Personal project, grown from the VecnaVerse hackathon</p>
+          <p><a href="https://github.com/Vaidehi42/SERA-CI" target="_blank" rel="noopener">View code</a></p>
+        </div></div>
+      </div>
+      <div class="t-item" data-shape="forest">
+        <h3><button type="button" aria-expanded="false">Job Layoff Risk Prediction <small>Machine learning</small></button></h3>
+        <div class="t-body"><div>
+          <p>Compared Logistic Regression, Decision Tree and Random Forest on Kaggle's "AI Impact on Jobs and Layoff Risk" dataset to predict automation and layoff risk. Random Forest performed best, at about 89% accuracy.</p>
+          <p class="stack">Python, Pandas, NumPy</p>
+        </div></div>
+      </div>
+      <div class="t-item" data-shape="scatter">
+        <h3><button type="button" aria-expanded="false">TikTok Video Dataset EDA <small>Analytics</small></button></h3>
+        <div class="t-body"><div>
+          <p>Cleaned and de-duplicated a raw video dataset, engineered Total Engagement and Engagement Rate from view, like, share and comment counts, and exported the enriched dataset.</p>
+          <p class="stack">Python, Pandas</p>
+          <p><a href="https://github.com/Vaidehi42/Tiktok_Dataset" target="_blank" rel="noopener">View code</a></p>
+        </div></div>
+      </div>
+      <div class="t-item" data-shape="page">
+        <h3><button type="button" aria-expanded="false">Zerodha Landing Page <small>Development</small></button></h3>
+        <div class="t-body"><div>
+          <p>A practice rebuild of Zerodha's landing page, with its navbar, hero, feature highlights and calls to action, made to sharpen responsive layout fundamentals.</p>
+          <p class="stack">HTML, CSS</p>
+          <p><a href="https://github.com/Vaidehi42/Zeroda-Website-Copy" target="_blank" rel="noopener">View code</a></p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="wrap" data-form="dust" data-screen-label="05 Skills">
+    <div class="sk-top">
+      <h2>Skills &amp; technologies</h2>
+      <p id="readout" aria-live="polite"><strong>Press a key</strong><span>See where each skill has been put to work.</span></p>
+    </div>
+    <div class="board-scene"><div class="board"></div></div>
+    <div class="legend" role="group" aria-label="Highlight a skill group">
+      <button type="button" data-g="lang" aria-pressed="false" style="--k:#8C2750">Languages</button>
+      <button type="button" data-g="data" aria-pressed="false" style="--k:#E6B4C7">Data / ML</button>
+      <button type="button" data-g="web" aria-pressed="false" style="--k:#FBF7F9">Web</button>
+      <button type="button" data-g="tool" aria-pressed="false" style="--k:#F0AE3A">Tools</button>
+    </div>
+  </section>
+
+  <section id="experience" class="wrap split right" data-form="flow" data-screen-label="06 Experience">
+    <div class="col">
+      <h2>Experience &amp; leadership</h2>
+      <h3>Event Coordinator</h3>
+      <p class="org">IIC DJSCE, volunteer</p>
+      <p class="lead">Supported event operations by guiding guests to the right registration desks, answering attendees' questions and helping keep registration running smoothly.</p>
+      <div class="teams">
+        <h3>Working in teams</h3>
+        <ul>
+          <li><strong>AdaptiveVision</strong><span>Team of four, over an 18–24 month timeline</span></li>
+          <li><strong>BriefReady</strong><span>Team of two, through three hackathon rounds</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="achievements" class="wrap split" data-form="field" data-screen-label="07 Hackathons">
+    <div class="col">
+      <h2>Hackathons &amp; achievements</h2>
+      <ul class="results">
+        <li><b>Top 3</b><div><h3>HackOps 2, Infomatrix</h3><p>VayuDrishti</p></div></li>
+        <li><b>Top 40</b><div><h3>CodeSlayer 2.0, NIT Delhi × DevSphereIndia</h3><p>Vridhi.ai, from 6,000+ registrations. Qualified for the Delhi finals.</p></div></li>
+        <li><b>Top 50</b><div><h3>CodeElitePune Hackathon, We Code Coders</h3><p>BriefReady, finalist stage in Round 3</p></div></li>
+        <li><b>Rank 24</b><div><h3>Binary Battle ML, Kaggle</h3><p>Bank customer churn on 165K records, with a LightGBM, XGBoost and CatBoost ensemble</p></div></li>
+        <li><b>Finalist</b><div><h3>Wildcards: Zerocode, Techfest IIT Bombay</h3><p>Prompt engineering and zero-code build competition</p></div></li>
+      </ul>
+      <p class="note">The field holds 6,000 points, one for each CodeSlayer registration. The 40 raised ones are the Top 40.</p>
+    </div>
+  </section>
+
+  <section id="learning" class="wrap" data-form="dust" data-screen-label="08 Certifications">
+    <h2>Certifications &amp; learning</h2>
+    <ul class="certs">
+      <li style="--a:16deg"><h3>Intro to Git</h3><p>Packt, via Coursera</p><a href="https://coursera.org/verify/1B8KXE9MRXNL" target="_blank" rel="noopener">Verify certificate</a></li>
+      <li style="--a:0deg"><h3>Linux for Developers</h3><p>The Linux Foundation, via Coursera</p><a href="https://coursera.org/verify/EM7JN8DTKFZR" target="_blank" rel="noopener">Verify certificate</a></li>
+      <li style="--a:-16deg"><h3>SQL</h3><p>OneRoadmap Skill Certification</p><a href="https://www.oneroadmap.io/skills/sql/certificate/CERT-CB8B8E9F" target="_blank" rel="noopener">Verify certificate</a></li>
+    </ul>
+    <div class="learning">
+      <h3>Learning now</h3>
+      <p class="lead">Reading the research on colour vision deficiency and daltonization for AdaptiveVision, and working with speech models through SERACI.</p>
+    </div>
+  </section>
+
+  <section id="contact" data-form="ripple" data-theme="dark" data-screen-label="09 Contact">
+    <div>
+      <h2>Open to internships and research</h2>
+      <p class="lead">If you're hiring an AI/ML or data intern, or looking for a student to join a research project, I'd like to hear about it.</p>
+      <a class="email" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=vaidehinar42@gmail.com" target="_blank" rel="noopener">vaidehinar42@gmail.com</a>
+      <div class="acts">
+        <div class="act-row">
+          <a class="btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=vaidehinar42@gmail.com&amp;su=Internship%20opportunity" target="_blank" rel="noopener">Offer an internship</a>
+          <a class="btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=vaidehinar42@gmail.com&amp;su=Research%20opportunity" target="_blank" rel="noopener">Discuss research</a>
+        </div>
+        <div class="act-row">
+          <a class="btn line" href="assets/Vaidehi-Narvekar-CV.pdf" download="Vaidehi Narvekar - CV.pdf"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg>Download CV</a>
+          <button class="btn line" id="copy" type="button" data-email="vaidehinar42@gmail.com"><svg class="ico ico-copy" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy email</span></button>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <div><a href="https://www.linkedin.com/in/vaidehi-narvekar-62a452387/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/Vaidehi42" target="_blank" rel="noopener">GitHub</a></div>
+      <span>Vaidehi Narvekar</span>
+    </footer>
+  </section>
+</main>
+
+<script src="vendor/three.min.js"></script>
+<script src="js/india.js"></script>
+<script src="js/forms.js"></script>
+<script src="js/stage.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
